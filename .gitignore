@@ -1,0 +1,13 @@
+# Python environments
+.venv/
+venv/
+__pycache__/
+
+# Data and Models
+data/
+models/chest_xray_model.pth
+
+# React build files
+frontend/node_modules/
+frontend/build/
+.env
